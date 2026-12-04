@@ -30,9 +30,11 @@
 
 <br />
 
-<p align="center">
-  I'm <strong>Hưng</strong> — a developer in Da Nang building full-stack web apps, AI video tools, and real-time systems from UI to database.
-</p>
+### 👋 About Me
+
+I'm **Nguyễn Hữu Hưng** (`zing`) — a full-stack developer based in **Da Nang, Vietnam**, currently in my final year of Software Engineering at **UTE - The University of Danang**. I enjoy following a product all the way from what users click and feel in the browser down to API design, real-time synchronization, security boundaries, and database persistence.
+
+I care deeply about clean, readable architecture and expressive UI/UX craftsmanship. Whether I'm building an AI-powered video pipeline (**ReviewLab**), a unified multi-provider real-time inbox (**OmniMail**), or role-based web platforms with **Next.js**, **ASP.NET Core 8**, and **FastAPI**, my goal is always the same: turn practical ideas into fast, reliable software that people actually enjoy using.
 
 <div align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-now-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-now-light.svg" /><img src="./assets/card-now-light.svg" alt="Now — Current Focus" width="48.5%" /></picture>
@@ -45,9 +47,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,cs,dotnet,py,fastapi,express,java,supabase,firebase,cloudflare,docker&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,cs,dotnet,py,fastapi,express,java,supabase,firebase,cloudflare,docker&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,cs,dotnet,py,fastapi,express,java,supabase,firebase,cloudflare,docker&perline=8&theme=light" alt="Tech stack icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Ccs%2Cdotnet%2Cpy%2Cfastapi%2Cexpress%2Cjava%2Csupabase%2Cfirebase%2Ccloudflare%2Cdocker&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Ccs%2Cdotnet%2Cpy%2Cfastapi%2Cexpress%2Cjava%2Csupabase%2Cfirebase%2Ccloudflare%2Cdocker&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Ccs%2Cdotnet%2Cpy%2Cfastapi%2Cexpress%2Cjava%2Csupabase%2Cfirebase%2Ccloudflare%2Cdocker&perline=8&theme=light" alt="Tech stack icons" />
   </picture>
 </div>
 
