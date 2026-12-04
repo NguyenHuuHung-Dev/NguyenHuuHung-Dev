@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="Hi, I'm Nguyễn Hữu Hưng — Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 312" width="1000" height="312" role="img" aria-label="Hi, I'm Nguyễn Hữu Hưng (zing) — Full-Stack Developer">
   <defs>
     <linearGradient id="shadowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#6366f1" />
@@ -7,11 +7,19 @@
       <stop offset="100%" stop-color="#06b6d4" />
     </linearGradient>
 
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="miniShadow" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ec4899" />
       <stop offset="50%" stop-color="#f59e0b" />
       <stop offset="100%" stop-color="#06b6d4" />
     </linearGradient>
+
+    <pattern id="swissGridDark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e6edf3" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="heroClip">
+      <rect x="8" y="8" width="972" height="284" rx="18" />
+    </clipPath>
   </defs>
 
   <style>
@@ -21,88 +29,170 @@
     .mono {
       font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
-    @keyframes floatSlow {
+    @keyframes floatCard {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-7px); }
+      50% { transform: translateY(-5px); }
     }
-    @keyframes floatAlt {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(5px); }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.8); }
+      50% { opacity: 0.4; transform: scale(0.8); }
     }
-    .float-slow { animation: floatSlow 4.5s ease-in-out infinite; }
-    .spark-a { animation: floatAlt 3.6s ease-in-out infinite; }
-    .spark-b { animation: floatSlow 3.9s ease-in-out infinite; }
-    .live-dot { animation: pulseDot 2.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .float-card { animation: floatCard 4.6s ease-in-out infinite; }
+    .spin-star { animation: spinSlow 14s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .live-dot { animation: pulseDot 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
   </style>
 
   <!-- Hard Colorful Offset Shadow -->
-  <rect x="16" y="16" width="972" height="222" rx="16" fill="url(#shadowGrad)" />
+  <rect x="16" y="16" width="972" height="284" rx="18" fill="url(#shadowGrad)" />
 
-  <!-- Main Card -->
-  <rect x="8" y="8" width="972" height="222" rx="16" fill="#161b22" stroke="#e6edf3" stroke-width="2" />
+  <!-- Main Card Base + Subtle Swiss Grid -->
+  <g clip-path="url(#heroClip)">
+    <rect x="8" y="8" width="972" height="284" rx="18" fill="#161b22" />
+    <rect x="8" y="8" width="972" height="284" fill="url(#swissGridDark)" />
+    <rect x="8" y="8" width="972" height="46" fill="#0d1117" />
+    <circle cx="962" cy="278" r="46" fill="#06b6d4" fill-opacity="0.16" />
+    <circle cx="595" cy="285" r="24" fill="#f59e0b" fill-opacity="0.16" />
+  </g>
 
-  <!-- Top Minimal Row -->
-  <circle cx="38" cy="34" r="5.5" fill="#ec4899" />
-  <circle cx="56" cy="34" r="5.5" fill="#f59e0b" />
-  <circle cx="74" cy="34" r="5.5" fill="#06b6d4" />
+  <!-- Outer Crisp Border -->
+  <rect x="8" y="8" width="972" height="284" rx="18" fill="none" stroke="#e6edf3" stroke-width="2" />
+  <line x1="8" y1="54" x2="980" y2="54" stroke="#e6edf3" stroke-opacity="0.14" stroke-width="1.2" />
 
-  <!-- Top-Right Status Pill -->
-  <rect x="832" y="21" width="122" height="26" rx="13" fill="#0d1117" stroke="#e6edf3" stroke-width="1.4" />
-  <circle class="live-dot" cx="848" cy="34" r="4.5" fill="#10b981" />
-  <text x="860" y="38.5" fill="#f8fafc" font-size="12" font-weight="600" class="ui">Open to build</text>
-
-  <!-- Left Content -->
-  <text x="38" y="74" fill="#94a3b8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">
-    DA NANG, VIETNAM • FULL-STACK
+  <!-- Top Chrome Row -->
+  <circle cx="36" cy="31" r="5.5" fill="#ec4899" />
+  <circle cx="54" cy="31" r="5.5" fill="#f59e0b" />
+  <circle cx="72" cy="31" r="5.5" fill="#06b6d4" />
+  <text x="92" y="35.5" fill="#94a3b8" font-size="12.5" font-weight="700" class="mono">
+    zing@lazingday.me ~ /profile
   </text>
 
-  <text x="38" y="118" fill="#f8fafc" font-size="36" font-weight="800" class="ui">
+  <!-- Top-Right Status Pill -->
+  <rect x="720" y="18" width="240" height="26" rx="13" fill="#161b22" stroke="#e6edf3" stroke-width="1.4" />
+  <circle class="live-dot" cx="737" cy="31" r="4.5" fill="#10b981" />
+  <text x="749" y="35.5" fill="#f8fafc" font-size="11.8" font-weight="700" class="mono">404 Job Not Found • Open</text>
+
+  <!-- LEFT CONTENT -->
+  <text x="36" y="84" font-size="12" font-weight="800" letter-spacing="1.4" class="mono">
+    <tspan fill="#f472b6">// </tspan>
+    <tspan fill="#94a3b8">FULL-STACK SOFTWARE ENGINEER • DA NANG, VN</tspan>
+  </text>
+
+  <text x="36" y="125" fill="#f8fafc" font-size="36" font-weight="800" class="ui">
     Hi, I'm Nguyễn Hữu Hưng
   </text>
 
-  <text x="38" y="149" fill="#94a3b8" font-size="16" font-weight="500" class="ui">
-    Building web apps, AI video tools &amp; real-time things.
+  <!-- Inline @zing pill -->
+  <rect x="516.5" y="100" width="64" height="26" rx="7" fill="#ec4899" />
+  <rect x="514" y="97.5" width="64" height="26" rx="7" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+  <text x="546" y="115" text-anchor="middle" fill="#f472b6" font-size="13" font-weight="800" class="mono">zing</text>
+
+  <text x="36" y="155" fill="#cbd5e1" font-size="14.5" font-weight="500" class="ui">
+    Crafting expressive web interfaces, scalable RESTful APIs &amp; real-time systems.
+  </text>
+  <text x="36" y="177" fill="#94a3b8" font-size="14.5" font-weight="500" class="ui">
+    Turning practical ideas into fast, secure, production-ready products.
   </text>
 
-  <!-- 4 Compact Colorful Pills with Mini Offset Shadows -->
+  <!-- Tech Pills Row 1: React, TypeScript, .NET 10, RESTful API, Next.js -->
   <g>
-    <rect x="40.5" y="178.5" width="98" height="32" rx="8" fill="#3b82f6" />
-    <rect x="38" y="176" width="98" height="32" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
-    <text x="87" y="196.5" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">TypeScript</text>
+    <rect x="38.5" y="201.5" width="76" height="31" rx="8" fill="#06b6d4" />
+    <rect x="36" y="199" width="76" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="74" y="219" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">React</text>
 
-    <rect x="150.5" y="178.5" width="82" height="32" rx="8" fill="#8b5cf6" />
-    <rect x="148" y="176" width="82" height="32" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
-    <text x="189" y="196.5" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">Next.js</text>
+    <rect x="124.5" y="201.5" width="104" height="31" rx="8" fill="#3b82f6" />
+    <rect x="122" y="199" width="104" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="174" y="219" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">TypeScript</text>
 
-    <rect x="244.5" y="178.5" width="76" height="32" rx="8" fill="#ec4899" />
-    <rect x="242" y="176" width="76" height="32" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
-    <text x="280" y="196.5" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">.NET 8</text>
+    <rect x="238.5" y="201.5" width="84" height="31" rx="8" fill="#8b5cf6" />
+    <rect x="236" y="199" width="84" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="278" y="219" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">.NET 10</text>
 
-    <rect x="332.5" y="178.5" width="84" height="32" rx="8" fill="#10b981" />
-    <rect x="330" y="176" width="84" height="32" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
-    <text x="372" y="196.5" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">FastAPI</text>
+    <rect x="332.5" y="201.5" width="114" height="31" rx="8" fill="#ec4899" />
+    <rect x="330" y="199" width="114" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="387" y="219" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">RESTful API</text>
+
+    <rect x="456.5" y="201.5" width="82" height="31" rx="8" fill="#f59e0b" />
+    <rect x="454" y="199" width="82" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="495" y="219" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">Next.js</text>
   </g>
 
-  <!-- Right Visual Accent: Floating Mini-Card + Sparks -->
-  <g class="float-slow">
-    <rect x="764" y="88" width="160" height="108" rx="16" fill="url(#accentGrad)" />
-    <rect x="756" y="80" width="160" height="108" rx="16" fill="#0d1117" stroke="#e6edf3" stroke-width="2" />
-    <text x="836" y="138" text-anchor="middle" font-size="36" font-weight="800" class="mono">
+  <!-- Tech Pills Row 2: FastAPI, Real-Time, SQL Server, Docker, Cloudflare -->
+  <g>
+    <rect x="38.5" y="242.5" width="84" height="31" rx="8" fill="#10b981" />
+    <rect x="36" y="240" width="84" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="78" y="260" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">FastAPI</text>
+
+    <rect x="132.5" y="242.5" width="102" height="31" rx="8" fill="#f472b6" />
+    <rect x="130" y="240" width="102" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="181" y="260" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">Real-Time</text>
+
+    <rect x="244.5" y="242.5" width="108" height="31" rx="8" fill="#ef4444" />
+    <rect x="242" y="240" width="108" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="296" y="260" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">SQL Server</text>
+
+    <rect x="362.5" y="242.5" width="82" height="31" rx="8" fill="#0ea5e9" />
+    <rect x="360" y="240" width="82" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="401" y="260" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">Docker</text>
+
+    <rect x="454.5" y="242.5" width="104" height="31" rx="8" fill="#f97316" />
+    <rect x="452" y="240" width="104" height="31" rx="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="504" y="260" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" class="ui">Cloudflare</text>
+  </g>
+
+  <!-- RIGHT: Floating Neo-Brutalist Dev Spec Card -->
+  <g class="float-card">
+    <rect x="628" y="83" width="328" height="192" rx="14" fill="url(#miniShadow)" />
+    <rect x="620" y="75" width="328" height="192" rx="14" fill="#0d1117" stroke="#e6edf3" stroke-width="1.8" />
+
+    <!-- Mini Card Header -->
+    <text x="638" y="101" font-size="14" font-weight="800" class="mono">
       <tspan fill="#818cf8">&lt;</tspan>
       <tspan fill="#f472b6">/</tspan>
       <tspan fill="#22d3ee">&gt;</tspan>
+      <tspan fill="#f8fafc"> DEV.PROFILE</tspan>
     </text>
-    <text x="836" y="166" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">
-      full-stack
+    <circle class="live-dot" cx="928" cy="96" r="4.5" fill="#f472b6" />
+    <line x1="620" y1="114" x2="948" y2="114" stroke="#e6edf3" stroke-opacity="0.14" stroke-width="1.2" />
+
+    <!-- Monospace Dev Lines -->
+    <text x="638" y="138" font-size="12.5" class="mono">
+      <tspan fill="#64748b">handle  : </tspan>
+      <tspan fill="#f472b6" font-weight="700">"zing"</tspan>
+    </text>
+    <text x="638" y="162" font-size="12.5" class="mono">
+      <tspan fill="#64748b">core    : </tspan>
+      <tspan fill="#818cf8" font-weight="700">["React", ".NET 10"]</tspan>
+    </text>
+    <text x="638" y="186" font-size="12.5" class="mono">
+      <tspan fill="#64748b">apis    : </tspan>
+      <tspan fill="#22d3ee" font-weight="700">"RESTful + Real-Time"</tspan>
+    </text>
+    <text x="638" y="210" font-size="12.5" class="mono">
+      <tspan fill="#64748b">shipped : </tspan>
+      <tspan fill="#fbbf24" font-weight="700">["OmniMail", "ReviewLab"]</tspan>
+    </text>
+    <text x="638" y="234" font-size="12.5" class="mono">
+      <tspan fill="#64748b">web     : </tspan>
+      <tspan fill="#f8fafc" font-weight="700">"lazingday.me"</tspan>
+    </text>
+
+    <rect x="636" y="244" width="296" height="15" rx="4" fill="#062e26" />
+    <text x="642" y="255" font-size="11.5" font-weight="800" fill="#6ee7b7" class="mono">
+      ● 200 OK — Ready to build something cool ↗
     </text>
   </g>
 
-  <!-- Floating Geometric Dots / Sparks -->
-  <rect class="spark-a" x="722" y="92" width="14" height="14" rx="4" fill="#f59e0b" stroke="#e6edf3" stroke-width="1.4" />
-  <circle class="spark-b" cx="935" cy="75" r="7" fill="#6366f1" stroke="#e6edf3" stroke-width="1.4" />
-  <circle class="spark-a" cx="934" cy="196" r="6" fill="#10b981" stroke="#e6edf3" stroke-width="1.4" />
+  <!-- Playful Bauhaus Micro Accents -->
+  <g transform="translate(598, 82)">
+    <g class="spin-star">
+      <rect x="-2.5" y="-10" width="5" height="20" rx="2.5" fill="#818cf8" />
+      <rect x="-2.5" y="-10" width="5" height="20" rx="2.5" fill="#818cf8" transform="rotate(60)" />
+      <rect x="-2.5" y="-10" width="5" height="20" rx="2.5" fill="#818cf8" transform="rotate(120)" />
+    </g>
+  </g>
+  <circle cx="956" cy="70" r="6" fill="#e95a53" stroke="#e6edf3" stroke-width="1.4" />
 </svg>

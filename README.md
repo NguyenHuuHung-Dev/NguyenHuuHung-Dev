@@ -34,7 +34,7 @@
 
 I'm **Nguyễn Hữu Hưng** (`zing`) — a full-stack developer based in **Da Nang, Vietnam**, currently in my final year of Software Engineering at **UTE - The University of Danang**. I enjoy following a product all the way from what users click and feel in the browser down to API design, real-time synchronization, security boundaries, and database persistence.
 
-I care deeply about clean, readable architecture and expressive UI/UX craftsmanship. Whether I'm building an AI-powered video pipeline (**ReviewLab**), a unified multi-provider real-time inbox (**OmniMail**), or role-based web platforms with **Next.js**, **ASP.NET Core 8**, and **FastAPI**, my goal is always the same: turn practical ideas into fast, reliable software that people actually enjoy using.
+I care deeply about clean, readable architecture and expressive UI/UX craftsmanship. Whether I'm building an AI-powered video pipeline (**ReviewLab**), a unified multi-provider real-time inbox (**OmniMail**), or role-based web platforms with **Next.js**, **.NET 10 (ASP.NET Core)**, and **FastAPI**, my goal is always the same: turn practical ideas into fast, reliable software that people actually enjoy using.
 
 <div align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-now-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-now-light.svg" /><img src="./assets/card-now-light.svg" alt="Now — Current Focus" width="48.5%" /></picture>
